@@ -99,5 +99,3 @@ Completed:
 - Frontend integration
 - Data persistence testing
 
-## Author
-Anupriya Dodla
